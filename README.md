@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Development continues in [`packages/ssl-inspector`](https://github.com/GuardBee/guardbee-mcp/tree/main/packages/ssl-inspector) in the [GuardBee/guardbee-mcp](https://github.com/GuardBee/guardbee-mcp) monorepo, published as [`@guardbee/mcp-ssl-inspector`](https://www.npmjs.com/package/@guardbee/mcp-ssl-inspector). Issues, releases and security fixes are there; this copy is not updated.
+
 # @guardbee/mcp-ssl-inspector
 
 [![npm version](https://img.shields.io/npm/v/@guardbee/mcp-ssl-inspector.svg)](https://www.npmjs.com/package/@guardbee/mcp-ssl-inspector)
